@@ -22,7 +22,7 @@ Usługi scentralizowanych portfeli internetowych używanych często jako bramki 
 Dla samych portfeli nie jest to problem, przeglądarkowe mogą uruchamiać kopanie po stronie przeglądarki użytkownika, podobnie jak aplikacje takie jak Canoe czy HODLER. Czas oczekiwania na wykopanie bloku może być problemem przy np. płatności w sklepie, ponieważ tak jak wspominaliśmy powyżej, jeśli nie mamy szczęścia, transakcja może trwać nawet minutę, zanim pojawi się jako oczekująca w portfelu sprzedawcy. Choć w większości portfeli informację "payment sent" widzimy praktycznie od razu po wysłaniu transakcji, nie jest to informacja o zakończeniu kopania jej bloku, a dopiero po wykopaniu bloku będzie ona widoczna w portfelu odbiorcy. NANO nie posiada klasycznego mempoola, czyli miejsca w np. blockchain'ie Bitcoin, gdzie przechowywane są informacje o niepotwierdzonych transakcjach. Informacja o istnieniu transakcji jest publikowana dopiero w momencie wykopania jej bloku przez wysyłającego, ale nadal nie jest potwierdzona u odbiorcy. 
 
 
-Informacje o POS w NANO: 
+## Informacje o POS w NANO: 
 
 
 
