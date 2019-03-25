@@ -24,7 +24,7 @@ Dla samych portfeli nie jest to problem, przeglądarkowe mogą uruchamiać kopan
 
 ## Informacje o POS w NANO: 
 
-
+(BRAK INFO)
 
 Powyższe informacje staraliśmy się opisać jak najprostszym językiem, aby były zrozumiałe również dla mniej zaawansowanych sympatyków NANO, jeśli dostrzegacie jakieś uproszczenie z którym się nie zgadzacie, zachęcamy do skomentowania. Będziemy również wdzięczni za merytoryczne uwagi do tekstu.
 
